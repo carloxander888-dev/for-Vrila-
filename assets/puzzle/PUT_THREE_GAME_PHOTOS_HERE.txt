@@ -1,1 +1,0 @@
-Put your 3 funny picture-game images in this folder. Update puzzleImages in content.js.
