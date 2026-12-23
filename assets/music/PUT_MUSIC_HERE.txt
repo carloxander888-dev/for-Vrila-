@@ -1,0 +1,1 @@
+Put a romantic, calming MP3 in this folder. Set musicFile in content.js.

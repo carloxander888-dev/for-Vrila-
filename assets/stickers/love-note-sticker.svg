@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<rect x="8" y="8" width="224" height="164" rx="18" fill="#fff5f7" stroke="#e8a9bd" stroke-width="3" stroke-dasharray="5 6"/>
+<path d="M120 88 C84 45 48 75 80 108 C96 124 112 112 120 101 C128 112 144 124 160 108 C192 75 156 45 120 88Z" fill="#e98eac"/>
+<path d="M120 88 C92 63 77 86 95 104 C106 114 115 105 120 98 C125 105 134 114 145 104 C163 86 148 63 120 88Z" fill="#f8c5d4"/>
+<text x="120" y="146" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#a65374">a little love note</text>
+</svg>
